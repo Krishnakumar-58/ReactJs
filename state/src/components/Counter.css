@@ -1,0 +1,8 @@
+.counter-container{
+
+    background: beige;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: 2px solid black;
+}
