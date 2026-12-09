@@ -1,0 +1,12 @@
+.box
+{
+    height: 400px;
+    width: 400px;
+    background: navy;
+}
+
+input, button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 15px;
+}
